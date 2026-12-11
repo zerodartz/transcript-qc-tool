@@ -6,8 +6,9 @@ It is one HTML file. Nothing is installed and nothing is uploaded: the video and
 
 ## Start
 
-1. Open `index.html` in a browser, or open the hosted page.
+1. Open `index.html` in a browser, or open the hosted page [https://zerodartz.github.io/transcript-qc-tool/](https://zerodartz.github.io/transcript-qc-tool/)
 2. Drop in the video and the transcript, or use **Open video** and **Open transcript**.
+3. Tool that can be used to create the initial transcript very fast thanks to local AI models on your own machine is here. [https://github.com/zerodartz/fast-transcriber-gui](https://github.com/zerodartz/fast-transcriber-gui)
 
 **Transcript:** the text file DaVinci Resolve exports (`[start - end]`, `*Speaker*`, text), or an `.srt` file.
 **Video:** MP4 (H.264), MOV, WebM, or an audio file. If you hear no sound, re-export the video with AAC audio.
